@@ -1,5 +1,3 @@
----
-
 ## 🤖 Modelos Aplicados
 
 ### 1. DBSCAN *(Density-Based Spatial Clustering)*
